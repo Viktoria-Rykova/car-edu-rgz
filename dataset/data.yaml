@@ -1,0 +1,5 @@
+path: ./dataset
+train: Raw/train.txt
+val: Raw/valid.txt
+nc: 7
+names: ['SERVING_SPOON', 'DINNER_KNIFE', 'KITCHEN_KNIFE', 'LADLE', 'SPATULA', 'WHISK', 'FISH_SLICE']
